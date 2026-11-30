@@ -1,21 +1,19 @@
 # C-Practice
 
-Small C programs I wrote while learning the language, grouped by topic, from basic to advanced. Each folder contains one `main.c`.
-
-Every program folder has its own mini README with a description, the concepts it covers and run instructions.
+Small C programs I write while learning the language. They are grouped by topic, from easy to harder. Each program has its own folder with a `main.c` and a short README.
 
 ## Topics
 
 | Topic | Programs |
 |-------|----------|
 
-## Run
+## How to run
 
-Requires `gcc` (or any C compiler). From a program's folder:
+You need a C compiler like `gcc`. Go into a program's folder and run:
 
 ```bash
 gcc main.c -o app
 ./app
 ```
 
-The file I/O programs read and write text files in the folder they are run from, so run them from inside their own folder. Sample input files (`data.txt`, `gymembers.txt`) are included. `write-file` and `copy-file` create their output files when run.
+A few programs read or write text files (the ones in `09-file-io` and the gym membership project), so run them from inside their own folder. I added small sample files so they work right away.
