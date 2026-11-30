@@ -1,0 +1,6 @@
+# Files created when the programs run
+data1.txt
+datacpy1.txt
+*.out
+a.out
+.DS_Store
