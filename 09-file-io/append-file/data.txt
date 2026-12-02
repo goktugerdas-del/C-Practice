@@ -1,0 +1,5 @@
+My study notes
+- Read the problem twice before coding
+- Test with small inputs first
+- Comment the tricky parts
+

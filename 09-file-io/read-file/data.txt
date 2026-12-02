@@ -1,0 +1,6 @@
+Learning C step by step
+Week 1: variables and types
+Week 2: conditions and loops
+Week 3: arrays and strings
+Week 4: functions and pointers
+Week 5: structs and files

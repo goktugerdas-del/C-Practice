@@ -1,0 +1,4 @@
+
+Ali  Can  Yilmaz  24  M  22.86  6  15000  
+Ayse  Nur  Demir  20  F  21.30  3  6000  
+Mehmet  Emir  Kaya  29  M  25.10  12  30000  

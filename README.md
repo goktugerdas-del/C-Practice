@@ -8,6 +8,12 @@ Small C programs I write while learning the language. They are grouped by topic,
 |-------|----------|
 | `02-conditions` | `age-check`, `square` |
 | `03-loops` | `count-pos-neg-zero`, `even-odd-sum`, `factorial`, `largest-number`, `product`, `pyramid` |
+| `04-arrays` | `array-average`, `grades-2d-array`, `sorting` |
+| `05-strings` | `letter-count`, `reverse-string`, `word-count` |
+| `06-functions` | `array-sum`, `combination`, `sort-with-pointers`, `text-scroll` |
+| `07-structs-and-classes` | `age-calculator`, `cars-array`, `struct-pointer`, `typedef` |
+| `09-file-io` | `append-file`, `copy-file`, `read-file`, `write-file` |
+| `10-mini-projects` | `calculator`, `gym-membership` |
 
 ## How to run
 
