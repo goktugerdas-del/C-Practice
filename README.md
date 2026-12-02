@@ -6,6 +6,7 @@ Small C programs I write while learning the language. They are grouped by topic,
 
 | Topic | Programs |
 |-------|----------|
+| `02-conditions` | `age-check`, `square` |
 
 ## How to run
 
