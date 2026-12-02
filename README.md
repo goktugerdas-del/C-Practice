@@ -7,6 +7,7 @@ Small C programs I write while learning the language. They are grouped by topic,
 | Topic | Programs |
 |-------|----------|
 | `02-conditions` | `age-check`, `square` |
+| `03-loops` | `count-pos-neg-zero`, `even-odd-sum`, `factorial`, `largest-number`, `product`, `pyramid` |
 
 ## How to run
 
